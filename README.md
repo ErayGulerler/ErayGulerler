@@ -9,8 +9,10 @@ I work in Customer Delivery Engineering at Nokia in Warsaw and study Computer Sc
 
 ### Machine Learning & Applied AI
 
+- **[North Quay](https://github.com/ErayGulerler/north-quay)** helps an underwriter trace findings to the source document and review them again when evidence changes. [Inspect the evaluation on synthetic cases](https://github.com/ErayGulerler/north-quay#verification-records).
 - **[Fraud Detection API](https://github.com/ErayGulerler/fraud-detection-api)** compares classifiers on 284,000 transactions and serves predictions through Flask. [Inspect the precision and recall results](https://github.com/ErayGulerler/fraud-detection-api#results) or [read the study on fraud-alert thresholds](https://github.com/ErayGulerler/fraud-detection-api/tree/research/monthly-thresholds/research/monthly_thresholds).
 - [Credible Classifier](https://github.com/ErayGulerler/credible-classifier) tests how a classifier’s confidence changes under input noise and compares SHAP and LIME explanations.
+- [xdetect](https://github.com/ErayGulerler/xdetect/tree/develop) uses OpenCV to locate the infrared marker on a drone charging station. [Inspect the detector code](https://github.com/ErayGulerler/xdetect/tree/develop/src/xdetect).
 
 ### Backend & Full-Stack Engineering
 
