@@ -16,6 +16,7 @@ I work in Customer Delivery Engineering at Nokia in Warsaw and study Computer Sc
 
 - **Backend · [FinTrack API](https://github.com/ErayGulerler/fintrack-api)** tracks personal finances through a Java and Spring Boot API backed by MySQL. [Try the API quick start](https://github.com/ErayGulerler/fintrack-api#api-quick-start).
 - **Full-stack · [Ops Dashboard](https://github.com/ErayGulerler/ops-dashboard)** brings department reports and quarterly metrics into one React dashboard. I led the team that built it with Express and SQLite. [Explore the API endpoints](https://github.com/ErayGulerler/ops-dashboard#api-endpoints).
+- **OpenSkyC2** was a six-person hackathon project. I built the React operator console and a simulated data source, and helped teammates agree on a shared message format so they could develop and test their components independently.
 - [TickLadder](https://github.com/ErayGulerler/TickLadder) maintains a C++ order book across 4,096 price levels. [Step through the replay](https://eraygulerler.github.io/#work) or [inspect the implementation](https://github.com/ErayGulerler/TickLadder/blob/main/include/tickladder/book.hpp).
 
 ### DevOps & Reliability
