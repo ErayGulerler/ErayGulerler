@@ -1,17 +1,24 @@
-[![Eray Gulerler. Networks, systems and software.](./profile-banner.png)](https://eraygulerler.github.io/)
+I work in Customer Delivery Engineering at Nokia in Warsaw and study Computer Science and Information Systems at Warsaw University of Technology. [Portfolio](https://eraygulerler.github.io/) · [LinkedIn](https://www.linkedin.com/in/eray-gulerler/)
 
-I work in **Customer Delivery Engineering at Nokia** in Warsaw and study **Computer Science and Information Systems at Warsaw University of Technology**. At Nokia I use Containerlab and SR Linux to reproduce network faults and check forwarding behaviour. My public projects cover market-data processing, authorization testing and release engineering.
+## Projects by role
 
-**[Portfolio and interactive replay](https://eraygulerler.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/eray-gulerler/)**
+### Data Engineering
 
-### Selected work
+- **[Parcel Invoice Audit](https://github.com/ErayGulerler/parcel-invoice-audit)** reconciles revised invoices against carrier tariffs in PySpark and Snowpark. [Run the sample audit](https://github.com/ErayGulerler/parcel-invoice-audit#run-the-example).
+- [BTC Execution Lab](https://github.com/ErayGulerler/BTC-Execution-Lab) uses Python and SQL to compare two trading schedules on historical BTC spot data.
 
-| Project | What to look for |
-| --- | --- |
-| [TickLadder](https://github.com/ErayGulerler/TickLadder) · C++20 | A two-level bitmap finds the next best quote after a price disappears. Tests compare the ladder with an ordered map over 300,000 random updates. |
-| [ClaimFence](https://github.com/ErayGulerler/ClaimFence) · Python | A 55-case HTTP test suite checks tenant boundaries and separation of duties in an expense API, including four seeded regressions. |
-| [CanaryLedger](https://github.com/ErayGulerler/CanaryLedger) · C++20 | A checkout release gate evaluates error and latency budgets. Includes CMake, Bazel and Jenkins configurations. |
-| [BTC Execution Lab](https://github.com/ErayGulerler/BTC-Execution-Lab) · C++17, Python, SQL | A replay simulator compares evenly timed and historical-volume execution schedules on BTC spot data. |
-| [Parcel invoice audit](https://github.com/ErayGulerler/parcel-invoice-audit) · PySpark, Snowpark | Resolves billing revisions, checks carrier tariffs and ranks potential overcharges for review. |
+### Machine Learning & Applied AI
 
-For a quick introduction, [step through TickLadder's sample tape](https://eraygulerler.github.io/#work), then inspect the [book implementation](https://github.com/ErayGulerler/TickLadder/blob/main/include/tickladder/book.hpp).
+- **[Fraud Detection API](https://github.com/ErayGulerler/fraud-detection-api)** compares classifiers on 284,000 transactions and serves predictions through Flask. [Inspect the precision and recall results](https://github.com/ErayGulerler/fraud-detection-api#results) or [read the study on fraud-alert thresholds](https://github.com/ErayGulerler/fraud-detection-api/tree/research/monthly-thresholds/research/monthly_thresholds).
+- [Credible Classifier](https://github.com/ErayGulerler/credible-classifier) tests how a classifier’s confidence changes under input noise and compares SHAP and LIME explanations.
+
+### Backend & Full-Stack Engineering
+
+- **Backend · [FinTrack API](https://github.com/ErayGulerler/fintrack-api)** tracks personal finances through a Java and Spring Boot API backed by MySQL. [Try the API quick start](https://github.com/ErayGulerler/fintrack-api#api-quick-start).
+- **Full-stack · [Ops Dashboard](https://github.com/ErayGulerler/ops-dashboard)** brings department reports and quarterly metrics into one React dashboard. I led the team that built it with Express and SQLite. [Explore the API endpoints](https://github.com/ErayGulerler/ops-dashboard#api-endpoints).
+- [TickLadder](https://github.com/ErayGulerler/TickLadder) maintains a C++ order book across 4,096 price levels. [Step through the replay](https://eraygulerler.github.io/#work) or [inspect the implementation](https://github.com/ErayGulerler/TickLadder/blob/main/include/tickladder/book.hpp).
+
+### DevOps & Reliability
+
+- **[CanaryLedger](https://github.com/ErayGulerler/CanaryLedger)** checks checkout error rates and latency before a release can proceed. [Inspect the Jenkins pipeline](https://github.com/ErayGulerler/CanaryLedger/blob/main/Jenkinsfile).
+- [Purchase Order Replay](https://github.com/ErayGulerler/purchase-order-replay) replays four synthetic order emails to catch stale updates and duplicate drafts in an integration workflow.
